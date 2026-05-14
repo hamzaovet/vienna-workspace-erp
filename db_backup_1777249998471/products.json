@@ -1,0 +1,322 @@
+[
+  {
+    "_id": "69ee7993b805ba9767bb4c5a",
+    "name": "غرفة نوم (Master Suite - \"الأوركيد\")",
+    "sku": "NX-2001",
+    "category": "69ee6d0fb805ba9767bb4bbb",
+    "stockQty": 1,
+    "packagingSize": 1,
+    "baseUnitName": "غرفة",
+    "costs": {
+      "manufacturing": 0,
+      "packagingCost": 0,
+      "overheadPercentage": 0,
+      "purchase": 0
+    },
+    "prices": {
+      "wholesale": 60000,
+      "retail": 64000,
+      "distributor": 0,
+      "representative": 0
+    },
+    "cartonPrice": 0,
+    "unitsPerCarton": 1,
+    "imageUrl": "https://i.ibb.co/mVT3n9Cf/7c6ff64fb36f.png",
+    "mainImage": "https://i.ibb.co/mVT3n9Cf/7c6ff64fb36f.png",
+    "description": "هيبة وفخامة كلاسيكية حديثة.",
+    "components": [
+      {
+        "name": "سرير كينج (King Bed)",
+        "image": "https://i.ibb.co/TDKCRLtD/40013d854116.png",
+        "dimensions": "200x200 سم",
+        "material": "خشب زان روماني + تنجيد مخملي كابوتونيه",
+        "_id": "69ee7993b805ba9767bb4c5b"
+      },
+      {
+        "name": "دولاب 6 درفة (6-Door Wardrobe)",
+        "image": "https://i.ibb.co/G3kcvMVK/4f1fe20ac387.png",
+        "dimensions": "240x220x60 سم",
+        "material": "خشب MDF إسباني عالي الكثافة + مرايا بلجيكي",
+        "_id": "69ee7993b805ba9767bb4c5c"
+      },
+      {
+        "name": "2 كمودينو (Nightstands)",
+        "image": "https://i.ibb.co/0RK2Xsm3/e285cd225910.png",
+        "dimensions": "55x45x40 سم",
+        "material": "زان + أدراج هيدروليك + سطح زجاجي حراري",
+        "_id": "69ee7993b805ba9767bb4c5d"
+      },
+      {
+        "name": "تسريحة مع مرآة (Dresser)",
+        "image": "https://i.ibb.co/WvPGm87P/4681d14875a0.png",
+        "dimensions": "140x80x45 سم",
+        "material": "زان + سطح رخام صناعي + مرآة مضيئة LED",
+        "_id": "69ee7993b805ba9767bb4c5e"
+      }
+    ],
+    "productType": "traded",
+    "purchaseCost": 0,
+    "avgCost": 0,
+    "formula": [],
+    "createdAt": "2026-04-26T20:46:12.011Z",
+    "updatedAt": "2026-04-26T22:06:13.505Z",
+    "__v": 0,
+    "origin": "مُصنع"
+  },
+  {
+    "_id": "69ee8be2a7ca97d66a00b906",
+    "name": "غرفة معيشة (Rooftop Lounge - \"الريفيرا\")",
+    "sku": "NX-2002",
+    "category": "69ee6d0fb805ba9767bb4bbb",
+    "origin": "جاهز",
+    "stockQty": 0,
+    "packagingSize": 1,
+    "baseUnitName": "طقم",
+    "costs": {
+      "manufacturing": 0,
+      "packagingCost": 0,
+      "overheadPercentage": 0,
+      "purchase": 0
+    },
+    "prices": {
+      "wholesale": 35000,
+      "retail": 37000,
+      "distributor": 0,
+      "representative": 0
+    },
+    "cartonPrice": 0,
+    "unitsPerCarton": 1,
+    "imageUrl": "https://i.ibb.co/dw5rm85P/bd3a60f5b180.png",
+    "mainImage": "https://i.ibb.co/dw5rm85P/bd3a60f5b180.png",
+    "description": "أنتريه مريح وعصري بخامات تتحمل.",
+    "components": [
+      {
+        "name": "كنبة ثلاثية (3-Seater Sofa)",
+        "image": "https://i.ibb.co/d0wvQYZ4/4c09e7eb153c.png",
+        "dimensions": "230x90 سم",
+        "material": "هيكل خشب سويدي + اسفنج كثافة 35 + قماش تركي معالج وضد الماء",
+        "_id": "69ee8be2a7ca97d66a00b907"
+      },
+      {
+        "name": "2 فوتيه الملك (2 Armchairs)",
+        "image": "https://i.ibb.co/nFhGxjK/22bf4a422dba.png",
+        "dimensions": "90x85 سم",
+        "material": "سويدي + اسفنج + أرجل خشب زان متين",
+        "_id": "69ee8be2a7ca97d66a00b908"
+      },
+      {
+        "name": "طاولة قهوة (Coffee Table)",
+        "image": "https://i.ibb.co/60qBVVbZ/d173b0abe2c4.png",
+        "dimensions": "120x60 سم",
+        "material": "هيكل معدني أسود مط + سطح خشب طبيعي سميك",
+        "_id": "69ee8be2a7ca97d66a00b909"
+      },
+      {
+        "name": "بانكيت ديكور (Pouf/Bench)",
+        "image": "https://i.ibb.co/CspWCfJ2/774ed62aa53f.png",
+        "dimensions": "100x40 سم",
+        "material": "تنجيد كابوتونيه بجلد مقلوب",
+        "_id": "69ee8be2a7ca97d66a00b90a"
+      }
+    ],
+    "productType": "traded",
+    "purchaseCost": 0,
+    "avgCost": 0,
+    "formula": [],
+    "createdAt": "2026-04-26T22:04:18.280Z",
+    "updatedAt": "2026-04-26T22:04:18.280Z",
+    "__v": 0
+  },
+  {
+    "_id": "69ee94dda7ca97d66a00b928",
+    "name": "غرفة سفرة (Dining Hall - \"الجراند الملكية\")",
+    "sku": "NX-2003",
+    "category": "69ee6d0fb805ba9767bb4bbb",
+    "origin": "جاهز",
+    "stockQty": 0,
+    "packagingSize": 1,
+    "baseUnitName": "طقم",
+    "costs": {
+      "manufacturing": 0,
+      "packagingCost": 0,
+      "overheadPercentage": 0,
+      "purchase": 0
+    },
+    "prices": {
+      "wholesale": 45000,
+      "retail": 49000,
+      "distributor": 0,
+      "representative": 0
+    },
+    "cartonPrice": 0,
+    "unitsPerCarton": 1,
+    "imageUrl": "https://i.ibb.co/3m3Hz3tN/6b123ae29749.png",
+    "mainImage": "https://i.ibb.co/3m3Hz3tN/6b123ae29749.png",
+    "description": "تصميم يجمع بين الفخامة والراحة العائلية",
+    "components": [
+      {
+        "name": "طاولة سفرة (Dining Table)",
+        "image": "https://i.ibb.co/rftg6wD1/ab7a09f59dbb.png",
+        "dimensions": "220x110 سم",
+        "material": "خشب زان + قشرة جوز طبيعي + أرجل بتصميم هندسي حديث",
+        "_id": "69ee94dda7ca97d66a00b929"
+      },
+      {
+        "name": "8 كراسي سفرة (8 Chairs)",
+        "image": "https://i.ibb.co/0pJFfWyK/4b354431498d.png",
+        "dimensions": "50x55 سم",
+        "material": "زان + تنجيد بجلد طبيعي فاخر + اسفنج مريح",
+        "_id": "69ee94dda7ca97d66a00b92a"
+      },
+      {
+        "name": "بوفيه طويل (Buffet)",
+        "image": "https://i.ibb.co/7J5B8BGc/17c3931ab626.png",
+        "dimensions": "200x85x45 سم",
+        "material": "زان + أدراج بنظام PUSH TO OPEN + سطح زجاجي أسود",
+        "_id": "69ee94dda7ca97d66a00b92b"
+      },
+      {
+        "name": "نيش عرض (Vitrine)",
+        "image": "https://i.ibb.co/HDjZrKL0/e668fe6c249b.png",
+        "dimensions": "110x190x40 سم",
+        "material": "زان + أرفف زجاجية سيكوريت 10 ملم + إضاءة LED داخلية",
+        "_id": "69ee94dda7ca97d66a00b92c"
+      }
+    ],
+    "productType": "traded",
+    "purchaseCost": 0,
+    "avgCost": 0,
+    "formula": [],
+    "createdAt": "2026-04-26T22:42:37.424Z",
+    "updatedAt": "2026-04-26T22:42:37.424Z",
+    "__v": 0
+  },
+  {
+    "_id": "69ee97a9a7ca97d66a00b938",
+    "name": "مكتب مدير تنفيذي (CEO Office - \"الألفا\")",
+    "sku": "NX-2004",
+    "category": "69ee6d0fb805ba9767bb4bbd",
+    "origin": "جاهز",
+    "stockQty": 0,
+    "packagingSize": 1,
+    "baseUnitName": "طقم",
+    "costs": {
+      "manufacturing": 0,
+      "packagingCost": 0,
+      "overheadPercentage": 0,
+      "purchase": 0
+    },
+    "prices": {
+      "wholesale": 52000,
+      "retail": 56000,
+      "distributor": 0,
+      "representative": 0
+    },
+    "cartonPrice": 0,
+    "unitsPerCarton": 1,
+    "imageUrl": "https://i.ibb.co/RG06TPYr/6eeeecd62123.png",
+    "mainImage": "https://i.ibb.co/RG06TPYr/6eeeecd62123.png",
+    "description": "قوة وسيطرة بتصميم عصري وبسيط.",
+    "components": [
+      {
+        "name": "مكتب مدير (CEO Desk)",
+        "image": "https://i.ibb.co/9mFYdrdN/b039c212fb52.png",
+        "dimensions": "220x100 سم",
+        "material": "خشب MDF إسباني مغطى بـ HPL المقاوم للخدش + هيكل معدني + صندوق كابلات مخفي",
+        "_id": "69ee97a9a7ca97d66a00b939"
+      },
+      {
+        "name": "كرسي مدير هيدروليك (Executive Chair)",
+        "image": "https://i.ibb.co/NgWJK7Ng/21d028123620.png",
+        "dimensions": "75x70 سم",
+        "material": "جلد طبيعي أسود + مساند يد قابلة للتعديل + قاعدة معدنية بـ 5 عجلات صوت",
+        "_id": "69ee97a9a7ca97d66a00b93a"
+      },
+      {
+        "name": "ترابيزة اجتماعات (Discussion Table)",
+        "image": "https://i.ibb.co/LDhY29jx/71f6d23d7f06.png",
+        "dimensions": "120x80 سم",
+        "material": "نفس خامة المكتب مع أرجل مركزية متينة",
+        "_id": "69ee97a9a7ca97d66a00b93b"
+      },
+      {
+        "name": "2 كرسي زائر (Visitor Chairs)",
+        "image": "https://i.ibb.co/svGKgzMh/c9a0fb422268.png",
+        "dimensions": "60x55 سم",
+        "material": "جلد طبيعي + قاعدة ثابتة على شكل S للحركة المريحة",
+        "_id": "69ee97a9a7ca97d66a00b93c"
+      },
+      {
+        "name": "مكتبة ملفات (Filing Cabinet)",
+        "image": "https://i.ibb.co/tTR94MbW/79f4032805aa.png",
+        "dimensions": "180x200x40 سم",
+        "material": "MDF + أبواب هيدروليك + قفل مركزي آمن",
+        "_id": "69ee97a9a7ca97d66a00b93d"
+      }
+    ],
+    "productType": "traded",
+    "purchaseCost": 0,
+    "avgCost": 0,
+    "formula": [],
+    "createdAt": "2026-04-26T22:54:33.381Z",
+    "updatedAt": "2026-04-26T22:54:33.381Z",
+    "__v": 0
+  },
+  {
+    "_id": "69ee99bca7ca97d66a00b949",
+    "name": "قاعة اجتماعات (Boardroom Table - \"أوركا ميتينج\")",
+    "sku": "NX-2005",
+    "category": "69ee6d0fb805ba9767bb4bbd",
+    "origin": "جاهز",
+    "stockQty": 0,
+    "packagingSize": 1,
+    "baseUnitName": "طقم",
+    "costs": {
+      "manufacturing": 0,
+      "packagingCost": 0,
+      "overheadPercentage": 0,
+      "purchase": 0
+    },
+    "prices": {
+      "wholesale": 23000,
+      "retail": 26000,
+      "distributor": 0,
+      "representative": 0
+    },
+    "cartonPrice": 0,
+    "unitsPerCarton": 1,
+    "imageUrl": "https://i.ibb.co/HDx2R7Dw/b628f06d0a0c.png",
+    "mainImage": "https://i.ibb.co/HDx2R7Dw/b628f06d0a0c.png",
+    "description": "مثالية لعقد الصفقات الكبيرة والاجتماعات الهامة",
+    "components": [
+      {
+        "name": "طاولة اجتماعات (Meeting Table)",
+        "image": "https://i.ibb.co/wZxsTmYR/868cf8f3f9a2.png",
+        "dimensions": "400x120 سم",
+        "material": "الخامة: خشب MDF عالي الجودة + سطح بانورامي زجاجي أسود + نظام متكامل للكابلات ووصلات الشاشات",
+        "_id": "69ee99bca7ca97d66a00b94a"
+      },
+      {
+        "name": "12 كرسي اجتماعات (12 Conference Chairs)",
+        "image": "https://i.ibb.co/wZs99vZx/7e6dc8fc2fa1.png",
+        "dimensions": "70x65 سم",
+        "material": "لخامة: جلد طبيعي + تصميم هندسي للظهر لراحة العمود الفقري + قاعدة ثابتة بأرجل معدنية بكروم",
+        "_id": "69ee99bca7ca97d66a00b94b"
+      },
+      {
+        "name": "وحدة خزانة (Storage Credenza)",
+        "image": "https://i.ibb.co/DDWHRbkk/95dfaea06b12.png",
+        "dimensions": "150x70x45 سم",
+        "material": "خشب MDF + أدراج هيدروليك + قفل مركزي آمن",
+        "_id": "69ee99bca7ca97d66a00b94c"
+      }
+    ],
+    "productType": "traded",
+    "purchaseCost": 0,
+    "avgCost": 0,
+    "formula": [],
+    "createdAt": "2026-04-26T23:03:24.162Z",
+    "updatedAt": "2026-04-26T23:03:24.162Z",
+    "__v": 0
+  }
+]

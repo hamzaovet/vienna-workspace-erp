@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* =============================================
+   VIENNA OFFICE FURNITURE — DESIGN SYSTEM
+   ============================================= */
+
+:root {
+  --background: #15110d;
+  --foreground: #f5f0ea;
+  --primary: #15110d;
+  --accent-wood: #b08955;
+  --accent-wood-light: #c9a46e;
+  --accent-wood-dark: #8a6a3e;
+  --font-brand: var(--font-cairo);
+  --font-body: var(--font-tajawal);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+}
+
+/* =============================================
+   BASE TYPOGRAPHY
+   ============================================= */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  /* Tajawal as default body font — clean modern Arabic */
+  font-family: var(--font-body), 'Tajawal', system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =============================================
+   BRAND DISPLAY FONT (Reem Kufi — mirrors logo Kufi style)
+   ============================================= */
+.brand-text {
+  font-family: var(--font-brand), 'Reem Kufi', system-ui, sans-serif !important;
+  font-weight: 700;
+  font-style: normal;
+  /* Kufi style: tight but not collapsed */
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+}
+
+/* =============================================
+   TYPOGRAPHY SCALE HELPERS
+   ============================================= */
+.text-display {
+  font-family: var(--font-brand), 'Cairo', sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+}
+
+.text-heading {
+  font-family: var(--font-brand), 'Cairo', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.text-body {
+  font-family: var(--font-body), 'Tajawal', sans-serif;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.text-label {
+  font-family: var(--font-body), 'Tajawal', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+/* Ensure nav links and UI labels use Tajawal */
+nav a, nav button, footer, .ui-label {
+  font-family: var(--font-body), 'Tajawal', sans-serif;
+}
